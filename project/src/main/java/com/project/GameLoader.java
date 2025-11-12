@@ -1,0 +1,4 @@
+
+interface GameLoader{
+    void loadGame();
+}
